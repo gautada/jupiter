@@ -1,0 +1,14 @@
+#cloud-config
+users:
+  - default
+  - name: ubuntu
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    shell: /bin/bash
+    ssh_authorized_keys:
+      - ssh-rsa AAAA...yourkey
+packages:
+  - htop
+  - curl
+runcmd:
+  - echo "Configured by cloud-init" > /etc/motd
+

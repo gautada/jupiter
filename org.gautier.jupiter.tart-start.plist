@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>org.gautier.jupiter.tart-start</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/opt/homebrew/bin/tart</string>
+        <string>run</string>
+        <string>jupiter</string>
+        <string>--no-gui</string>
+    </array>
+
+    <!-- Run automatically at boot -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- Do not restart when manually stopped -->
+    <key>KeepAlive</key>
+    <false/>
+</dict>
+</plist>
+
